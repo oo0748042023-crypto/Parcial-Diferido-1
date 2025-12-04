@@ -22,7 +22,7 @@ texto = st.text_area("Ingrese el texto aqui: ", key="input_text")
 if st.button("Analisar sentimiento"):
     analizador = TextBlob(texto)
     polaridad = analizador.sentiment.polarity
-    sentimiento = clasificar_sentimiento_textblob(polaridad)
+    sentimiento = clasificar_sentimientos_textblob(polaridad)
     
     # Muestra el resultado con formato de color
     if sentimiento == "positivo":
@@ -79,4 +79,5 @@ st.caption("Realizado por: [Milton Ortiz] | Análisis de Sistemas Expertos")
 
 ##Realizado por Milton Isabel Ortiz Ortiz - OO0748042023
 ## Regional San Miguel
+
 ##Parcial 1 Diferido
